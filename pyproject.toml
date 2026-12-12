@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68]
+build-backend = "setup.tools.build_meta
+
+[project]
+name = "purrneko"
+version = "1.0.0"
+description = "a anime image viewer built just for you."
+requires-python = ">3.10"
+license = MIT
+
+[project.scripts]
+purrneko = "purrneko:main"
+
+[tool.setuptools]
+py-modules = ["purrnkeo"]
